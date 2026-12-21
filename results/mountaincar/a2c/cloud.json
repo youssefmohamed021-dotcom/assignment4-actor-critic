@@ -1,0 +1,750 @@
+{
+  "entity": "deslayer624-cufe-2026",
+  "project": "assignment4-actor-critic",
+  "id": "mountaincar-a2c-1b24336dd01f",
+  "url": "https://forge.coreweave.com/wandb/deslayer624-cufe-2026/assignment4-actor-critic/runs/mountaincar-a2c-1b24336dd01f",
+  "validation": [
+    {
+      "transitions": 8192,
+      "candidate0/return": -136.125,
+      "candidate1/return": -138.875
+    },
+    {
+      "transitions": 16384,
+      "candidate0/return": -136.375,
+      "candidate1/return": -137.5
+    },
+    {
+      "transitions": 24576,
+      "candidate0/return": -137.125,
+      "candidate1/return": -123.75
+    },
+    {
+      "transitions": 32768,
+      "candidate0/return": -137.25,
+      "candidate1/return": -134.75
+    },
+    {
+      "transitions": 40960,
+      "candidate0/return": -137.375,
+      "candidate1/return": -122.625
+    },
+    {
+      "transitions": 49152,
+      "candidate0/return": -137.625,
+      "candidate1/return": -121
+    },
+    {
+      "transitions": 57344,
+      "candidate0/return": -137.5,
+      "candidate1/return": -119.125
+    },
+    {
+      "transitions": 65536,
+      "candidate0/return": -145,
+      "candidate1/return": -118.625
+    }
+  ],
+  "test": [
+    {
+      "episode": 1,
+      "test/seed": 10000,
+      "test/duration": 122,
+      "test/return": -122,
+      "test/success": 1
+    },
+    {
+      "episode": 2,
+      "test/seed": 10001,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 3,
+      "test/seed": 10002,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 4,
+      "test/seed": 10003,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 5,
+      "test/seed": 10004,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 6,
+      "test/seed": 10005,
+      "test/duration": 115,
+      "test/return": -115,
+      "test/success": 1
+    },
+    {
+      "episode": 7,
+      "test/seed": 10006,
+      "test/duration": 114,
+      "test/return": -114,
+      "test/success": 1
+    },
+    {
+      "episode": 8,
+      "test/seed": 10007,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 9,
+      "test/seed": 10008,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 10,
+      "test/seed": 10009,
+      "test/duration": 122,
+      "test/return": -122,
+      "test/success": 1
+    },
+    {
+      "episode": 11,
+      "test/seed": 10010,
+      "test/duration": 114,
+      "test/return": -114,
+      "test/success": 1
+    },
+    {
+      "episode": 12,
+      "test/seed": 10011,
+      "test/duration": 122,
+      "test/return": -122,
+      "test/success": 1
+    },
+    {
+      "episode": 13,
+      "test/seed": 10012,
+      "test/duration": 113,
+      "test/return": -113,
+      "test/success": 1
+    },
+    {
+      "episode": 14,
+      "test/seed": 10013,
+      "test/duration": 123,
+      "test/return": -123,
+      "test/success": 1
+    },
+    {
+      "episode": 15,
+      "test/seed": 10014,
+      "test/duration": 114,
+      "test/return": -114,
+      "test/success": 1
+    },
+    {
+      "episode": 16,
+      "test/seed": 10015,
+      "test/duration": 122,
+      "test/return": -122,
+      "test/success": 1
+    },
+    {
+      "episode": 17,
+      "test/seed": 10016,
+      "test/duration": 114,
+      "test/return": -114,
+      "test/success": 1
+    },
+    {
+      "episode": 18,
+      "test/seed": 10017,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 19,
+      "test/seed": 10018,
+      "test/duration": 123,
+      "test/return": -123,
+      "test/success": 1
+    },
+    {
+      "episode": 20,
+      "test/seed": 10019,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 21,
+      "test/seed": 10020,
+      "test/duration": 113,
+      "test/return": -113,
+      "test/success": 1
+    },
+    {
+      "episode": 22,
+      "test/seed": 10021,
+      "test/duration": 114,
+      "test/return": -114,
+      "test/success": 1
+    },
+    {
+      "episode": 23,
+      "test/seed": 10022,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 24,
+      "test/seed": 10023,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 25,
+      "test/seed": 10024,
+      "test/duration": 113,
+      "test/return": -113,
+      "test/success": 1
+    },
+    {
+      "episode": 26,
+      "test/seed": 10025,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 27,
+      "test/seed": 10026,
+      "test/duration": 122,
+      "test/return": -122,
+      "test/success": 1
+    },
+    {
+      "episode": 28,
+      "test/seed": 10027,
+      "test/duration": 116,
+      "test/return": -116,
+      "test/success": 1
+    },
+    {
+      "episode": 29,
+      "test/seed": 10028,
+      "test/duration": 115,
+      "test/return": -115,
+      "test/success": 1
+    },
+    {
+      "episode": 30,
+      "test/seed": 10029,
+      "test/duration": 113,
+      "test/return": -113,
+      "test/success": 1
+    },
+    {
+      "episode": 31,
+      "test/seed": 10030,
+      "test/duration": 116,
+      "test/return": -116,
+      "test/success": 1
+    },
+    {
+      "episode": 32,
+      "test/seed": 10031,
+      "test/duration": 113,
+      "test/return": -113,
+      "test/success": 1
+    },
+    {
+      "episode": 33,
+      "test/seed": 10032,
+      "test/duration": 124,
+      "test/return": -124,
+      "test/success": 1
+    },
+    {
+      "episode": 34,
+      "test/seed": 10033,
+      "test/duration": 114,
+      "test/return": -114,
+      "test/success": 1
+    },
+    {
+      "episode": 35,
+      "test/seed": 10034,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 36,
+      "test/seed": 10035,
+      "test/duration": 113,
+      "test/return": -113,
+      "test/success": 1
+    },
+    {
+      "episode": 37,
+      "test/seed": 10036,
+      "test/duration": 113,
+      "test/return": -113,
+      "test/success": 1
+    },
+    {
+      "episode": 38,
+      "test/seed": 10037,
+      "test/duration": 122,
+      "test/return": -122,
+      "test/success": 1
+    },
+    {
+      "episode": 39,
+      "test/seed": 10038,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 40,
+      "test/seed": 10039,
+      "test/duration": 113,
+      "test/return": -113,
+      "test/success": 1
+    },
+    {
+      "episode": 41,
+      "test/seed": 10040,
+      "test/duration": 118,
+      "test/return": -118,
+      "test/success": 1
+    },
+    {
+      "episode": 42,
+      "test/seed": 10041,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 43,
+      "test/seed": 10042,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 44,
+      "test/seed": 10043,
+      "test/duration": 120,
+      "test/return": -120,
+      "test/success": 1
+    },
+    {
+      "episode": 45,
+      "test/seed": 10044,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 46,
+      "test/seed": 10045,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 47,
+      "test/seed": 10046,
+      "test/duration": 122,
+      "test/return": -122,
+      "test/success": 1
+    },
+    {
+      "episode": 48,
+      "test/seed": 10047,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 49,
+      "test/seed": 10048,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 50,
+      "test/seed": 10049,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 51,
+      "test/seed": 10050,
+      "test/duration": 117,
+      "test/return": -117,
+      "test/success": 1
+    },
+    {
+      "episode": 52,
+      "test/seed": 10051,
+      "test/duration": 115,
+      "test/return": -115,
+      "test/success": 1
+    },
+    {
+      "episode": 53,
+      "test/seed": 10052,
+      "test/duration": 122,
+      "test/return": -122,
+      "test/success": 1
+    },
+    {
+      "episode": 54,
+      "test/seed": 10053,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 55,
+      "test/seed": 10054,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 56,
+      "test/seed": 10055,
+      "test/duration": 115,
+      "test/return": -115,
+      "test/success": 1
+    },
+    {
+      "episode": 57,
+      "test/seed": 10056,
+      "test/duration": 119,
+      "test/return": -119,
+      "test/success": 1
+    },
+    {
+      "episode": 58,
+      "test/seed": 10057,
+      "test/duration": 117,
+      "test/return": -117,
+      "test/success": 1
+    },
+    {
+      "episode": 59,
+      "test/seed": 10058,
+      "test/duration": 115,
+      "test/return": -115,
+      "test/success": 1
+    },
+    {
+      "episode": 60,
+      "test/seed": 10059,
+      "test/duration": 115,
+      "test/return": -115,
+      "test/success": 1
+    },
+    {
+      "episode": 61,
+      "test/seed": 10060,
+      "test/duration": 123,
+      "test/return": -123,
+      "test/success": 1
+    },
+    {
+      "episode": 62,
+      "test/seed": 10061,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 63,
+      "test/seed": 10062,
+      "test/duration": 122,
+      "test/return": -122,
+      "test/success": 1
+    },
+    {
+      "episode": 64,
+      "test/seed": 10063,
+      "test/duration": 115,
+      "test/return": -115,
+      "test/success": 1
+    },
+    {
+      "episode": 65,
+      "test/seed": 10064,
+      "test/duration": 124,
+      "test/return": -124,
+      "test/success": 1
+    },
+    {
+      "episode": 66,
+      "test/seed": 10065,
+      "test/duration": 114,
+      "test/return": -114,
+      "test/success": 1
+    },
+    {
+      "episode": 67,
+      "test/seed": 10066,
+      "test/duration": 116,
+      "test/return": -116,
+      "test/success": 1
+    },
+    {
+      "episode": 68,
+      "test/seed": 10067,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 69,
+      "test/seed": 10068,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 70,
+      "test/seed": 10069,
+      "test/duration": 123,
+      "test/return": -123,
+      "test/success": 1
+    },
+    {
+      "episode": 71,
+      "test/seed": 10070,
+      "test/duration": 114,
+      "test/return": -114,
+      "test/success": 1
+    },
+    {
+      "episode": 72,
+      "test/seed": 10071,
+      "test/duration": 123,
+      "test/return": -123,
+      "test/success": 1
+    },
+    {
+      "episode": 73,
+      "test/seed": 10072,
+      "test/duration": 116,
+      "test/return": -116,
+      "test/success": 1
+    },
+    {
+      "episode": 74,
+      "test/seed": 10073,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 75,
+      "test/seed": 10074,
+      "test/duration": 120,
+      "test/return": -120,
+      "test/success": 1
+    },
+    {
+      "episode": 76,
+      "test/seed": 10075,
+      "test/duration": 117,
+      "test/return": -117,
+      "test/success": 1
+    },
+    {
+      "episode": 77,
+      "test/seed": 10076,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 78,
+      "test/seed": 10077,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 79,
+      "test/seed": 10078,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 80,
+      "test/seed": 10079,
+      "test/duration": 115,
+      "test/return": -115,
+      "test/success": 1
+    },
+    {
+      "episode": 81,
+      "test/seed": 10080,
+      "test/duration": 115,
+      "test/return": -115,
+      "test/success": 1
+    },
+    {
+      "episode": 82,
+      "test/seed": 10081,
+      "test/duration": 122,
+      "test/return": -122,
+      "test/success": 1
+    },
+    {
+      "episode": 83,
+      "test/seed": 10082,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 84,
+      "test/seed": 10083,
+      "test/duration": 120,
+      "test/return": -120,
+      "test/success": 1
+    },
+    {
+      "episode": 85,
+      "test/seed": 10084,
+      "test/duration": 113,
+      "test/return": -113,
+      "test/success": 1
+    },
+    {
+      "episode": 86,
+      "test/seed": 10085,
+      "test/duration": 123,
+      "test/return": -123,
+      "test/success": 1
+    },
+    {
+      "episode": 87,
+      "test/seed": 10086,
+      "test/duration": 122,
+      "test/return": -122,
+      "test/success": 1
+    },
+    {
+      "episode": 88,
+      "test/seed": 10087,
+      "test/duration": 115,
+      "test/return": -115,
+      "test/success": 1
+    },
+    {
+      "episode": 89,
+      "test/seed": 10088,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 90,
+      "test/seed": 10089,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 91,
+      "test/seed": 10090,
+      "test/duration": 116,
+      "test/return": -116,
+      "test/success": 1
+    },
+    {
+      "episode": 92,
+      "test/seed": 10091,
+      "test/duration": 117,
+      "test/return": -117,
+      "test/success": 1
+    },
+    {
+      "episode": 93,
+      "test/seed": 10092,
+      "test/duration": 113,
+      "test/return": -113,
+      "test/success": 1
+    },
+    {
+      "episode": 94,
+      "test/seed": 10093,
+      "test/duration": 122,
+      "test/return": -122,
+      "test/success": 1
+    },
+    {
+      "episode": 95,
+      "test/seed": 10094,
+      "test/duration": 114,
+      "test/return": -114,
+      "test/success": 1
+    },
+    {
+      "episode": 96,
+      "test/seed": 10095,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    },
+    {
+      "episode": 97,
+      "test/seed": 10096,
+      "test/duration": 123,
+      "test/return": -123,
+      "test/success": 1
+    },
+    {
+      "episode": 98,
+      "test/seed": 10097,
+      "test/duration": 122,
+      "test/return": -122,
+      "test/success": 1
+    },
+    {
+      "episode": 99,
+      "test/seed": 10098,
+      "test/duration": 122,
+      "test/return": -122,
+      "test/success": 1
+    },
+    {
+      "episode": 100,
+      "test/seed": 10099,
+      "test/duration": 121,
+      "test/return": -121,
+      "test/success": 1
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "initial": {
+    "cartpole": {
+      "successes": 100,
+      "episodes": 100,
+      "duration_mean": 500.0,
+      "duration_std": 0.0,
+      "duration_min": 500,
+      "duration_max": 500,
+      "reward_mean": 500.0,
+      "reward_std": 0.0,
+      "reward_min": 500.0,
+      "reward_max": 500.0
+    },
+    "acrobot": {
+      "successes": 0,
+      "episodes": 100,
+      "duration_mean": 500.0,
+      "duration_std": 0.0,
+      "duration_min": 500,
+      "duration_max": 500,
+      "reward_mean": -500.0,
+      "reward_std": 0.0,
+      "reward_min": -500.0,
+      "reward_max": -500.0
+    },
+    "mountaincar": {
+      "successes": 0,
+      "episodes": 100,
+      "duration_mean": 200.0,
+      "duration_std": 0.0,
+      "duration_min": 200,
+      "duration_max": 200,
+      "reward_mean": -200.0,
+      "reward_std": 0.0,
+      "reward_min": -200.0,
+      "reward_max": -200.0
+    }
+  },
+  "cartpole": [
+    {
+      "seed": 42,
+      "initial": {
+        "successes": 100,
+        "episodes": 100,
+        "duration_mean": 500.0,
+        "duration_std": 0.0,
+        "duration_min": 500,
+        "duration_max": 500,
+        "reward_mean": 500.0,
+        "reward_std": 0.0,
+        "reward_min": 500.0,
+        "reward_max": 500.0
+      },
+      "ppo": {
+        "successes": 100,
+        "episodes": 100,
+        "duration_mean": 500.0,
+        "duration_std": 0.0,
+        "duration_min": 500,
+        "duration_max": 500,
+        "reward_mean": 500.0,
+        "reward_std": 0.0,
+        "reward_min": 500.0,
+        "reward_max": 500.0
+      },
+      "sac": {
+        "successes": 23,
+        "episodes": 100,
+        "duration_mean": 199.54,
+        "duration_std": 165.3586659355959,
+        "duration_min": 80,
+        "duration_max": 500,
+        "reward_mean": 199.54,
+        "reward_std": 165.3586659355959,
+        "reward_min": 80.0,
+        "reward_max": 500.0
+      },
+      "a2c": {
+        "successes": 100,
+        "episodes": 100,
+        "duration_mean": 500.0,
+        "duration_std": 0.0,
+        "duration_min": 500,
+        "duration_max": 500,
+        "reward_mean": 500.0,
+        "reward_std": 0.0,
+        "reward_min": 500.0,
+        "reward_max": 500.0
+      }
+    },
+    {
+      "seed": 7,
+      "initial": {
+        "successes": 0,
+        "episodes": 100,
+        "duration_mean": 9.71,
+        "duration_std": 0.6048966853934644,
+        "duration_min": 8,
+        "duration_max": 11,
+        "reward_mean": 9.71,
+        "reward_std": 0.6048966853934644,
+        "reward_min": 8.0,
+        "reward_max": 11.0
+      },
+      "ppo": {
+        "successes": 100,
+        "episodes": 100,
+        "duration_mean": 500.0,
+        "duration_std": 0.0,
+        "duration_min": 500,
+        "duration_max": 500,
+        "reward_mean": 500.0,
+        "reward_std": 0.0,
+        "reward_min": 500.0,
+        "reward_max": 500.0
+      },
+      "sac": {
+        "successes": 0,
+        "episodes": 100,
+        "duration_mean": 9.32,
+        "duration_std": 0.6910861017268399,
+        "duration_min": 8,
+        "duration_max": 11,
+        "reward_mean": 9.32,
+        "reward_std": 0.6910861017268399,
+        "reward_min": 8.0,
+        "reward_max": 11.0
+      },
+      "a2c": {
+        "successes": 0,
+        "episodes": 100,
+        "duration_mean": 9.77,
+        "duration_std": 0.5631163290120434,
+        "duration_min": 8,
+        "duration_max": 11,
+        "reward_mean": 9.77,
+        "reward_std": 0.5631163290120434,
+        "reward_min": 8.0,
+        "reward_max": 11.0
+      }
+    },
+    {
+      "seed": 21,
+      "initial": {
+        "successes": 100,
+        "episodes": 100,
+        "duration_mean": 500.0,
+        "duration_std": 0.0,
+        "duration_min": 500,
+        "duration_max": 500,
+        "reward_mean": 500.0,
+        "reward_std": 0.0,
+        "reward_min": 500.0,
+        "reward_max": 500.0
+      },
+      "ppo": {
+        "successes": 95,
+        "episodes": 100,
+        "duration_mean": 495.71,
+        "duration_std": 20.18578460204111,
+        "duration_min": 381,
+        "duration_max": 500,
+        "reward_mean": 495.71,
+        "reward_std": 20.18578460204111,
+        "reward_min": 381.0,
+        "reward_max": 500.0
+      },
+      "sac": {
+        "successes": 0,
+        "episodes": 100,
+        "duration_mean": 9.04,
+        "duration_std": 0.6151422599691879,
+        "duration_min": 8,
+        "duration_max": 10,
+        "reward_mean": 9.04,
+        "reward_std": 0.6151422599691879,
+        "reward_min": 8.0,
+        "reward_max": 10.0
+      },
+      "a2c": {
+        "successes": 83,
+        "episodes": 100,
+        "duration_mean": 482.21,
+        "duration_std": 48.68886833763956,
+        "duration_min": 280,
+        "duration_max": 500,
+        "reward_mean": 482.21,
+        "reward_std": 48.68886833763956,
+        "reward_min": 280.0,
+        "reward_max": 500.0
+      }
+    },
+    {
+      "seed": 123,
+      "initial": {
+        "successes": 0,
+        "episodes": 100,
+        "duration_mean": 16.21,
+        "duration_std": 4.33888234456755,
+        "duration_min": 10,
+        "duration_max": 28,
+        "reward_mean": 16.21,
+        "reward_std": 4.33888234456755,
+        "reward_min": 10.0,
+        "reward_max": 28.0
+      },
+      "ppo": {
+        "successes": 0,
+        "episodes": 100,
+        "duration_mean": 76.35,
+        "duration_std": 61.82707740141045,
+        "duration_min": 39,
+        "duration_max": 482,
+        "reward_mean": 76.35,
+        "reward_std": 61.82707740141045,
+        "reward_min": 39.0,
+        "reward_max": 482.0
+      },
+      "sac": {
+        "successes": 0,
+        "episodes": 100,
+        "duration_mean": 36.13,
+        "duration_std": 14.108617933731141,
+        "duration_min": 20,
+        "duration_max": 95,
+        "reward_mean": 36.13,
+        "reward_std": 14.108617933731141,
+        "reward_min": 20.0,
+        "reward_max": 95.0
+      },
+      "a2c": {
+        "successes": 0,
+        "episodes": 100,
+        "duration_mean": 14.51,
+        "duration_std": 6.562766185077752,
+        "duration_min": 8,
+        "duration_max": 57,
+        "reward_mean": 14.51,
+        "reward_std": 6.562766185077752,
+        "reward_min": 8.0,
+        "reward_max": 57.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "gamma": 0.5,
+  "lr": 0.001,
+  "steps": 8192,
+  "train_seconds": 7.741341899999952,
+  "best": {
+    "successes": 3,
+    "episodes": 8,
+    "duration_mean": 416.375,
+    "duration_std": 111.05171936985037,
+    "duration_min": 244,
+    "duration_max": 500,
+    "reward_mean": -416.0,
+    "reward_std": 111.52241927074574,
+    "reward_min": -500.0,
+    "reward_max": -243.0,
+    "step": 8192,
+    "train_seconds": 7.741341899999952,
+    "policy_loss": -0.05144573085165272,
+    "critic_loss": 0.15422504392762978,
+    "entropy": 1.0044789920912849
+  },
+  "checks": [
+    {
+      "successes": 3,
+      "episodes": 8,
+      "duration_mean": 416.375,
+      "duration_std": 111.05171936985037,
+      "duration_min": 244,
+      "duration_max": 500,
+      "reward_mean": -416.0,
+      "reward_std": 111.52241927074574,
+      "reward_min": -500.0,
+      "reward_max": -243.0,
+      "step": 8192,
+      "train_seconds": 7.741341899999952,
+      "policy_loss": -0.05144573085165272,
+      "critic_loss": 0.15422504392762978,
+      "entropy": 1.0044789920912849
+    }
+  ]
+}

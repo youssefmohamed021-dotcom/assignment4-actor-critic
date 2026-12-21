@@ -1,0 +1,821 @@
+{
+  "task": "mountaincar",
+  "environment": "MountainCar-v0",
+  "algorithm": "ppo",
+  "seed": 42,
+  "chosen": 1,
+  "summary": {
+    "successes": 100,
+    "episodes": 100,
+    "duration_mean": 110.38,
+    "duration_std": 12.041411877350596,
+    "duration_min": 85,
+    "duration_max": 123,
+    "reward_mean": -110.38,
+    "reward_std": 12.041411877350596,
+    "reward_min": -123.0,
+    "reward_max": -85.0
+  },
+  "episodes": [
+    {
+      "seed": 10000,
+      "duration": 121,
+      "reward": -121.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10001,
+      "duration": 93,
+      "reward": -93.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10002,
+      "duration": 100,
+      "reward": -100.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10003,
+      "duration": 95,
+      "reward": -95.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10004,
+      "duration": 88,
+      "reward": -88.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10005,
+      "duration": 114,
+      "reward": -114.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10006,
+      "duration": 113,
+      "reward": -113.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10007,
+      "duration": 89,
+      "reward": -89.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10008,
+      "duration": 120,
+      "reward": -120.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10009,
+      "duration": 121,
+      "reward": -121.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10010,
+      "duration": 113,
+      "reward": -113.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10011,
+      "duration": 122,
+      "reward": -122.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10012,
+      "duration": 113,
+      "reward": -113.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10013,
+      "duration": 123,
+      "reward": -123.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10014,
+      "duration": 113,
+      "reward": -113.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10015,
+      "duration": 122,
+      "reward": -122.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10016,
+      "duration": 113,
+      "reward": -113.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10017,
+      "duration": 120,
+      "reward": -120.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10018,
+      "duration": 122,
+      "reward": -122.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10019,
+      "duration": 96,
+      "reward": -96.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10020,
+      "duration": 113,
+      "reward": -113.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10021,
+      "duration": 114,
+      "reward": -114.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10022,
+      "duration": 93,
+      "reward": -93.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10023,
+      "duration": 97,
+      "reward": -97.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10024,
+      "duration": 113,
+      "reward": -113.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10025,
+      "duration": 120,
+      "reward": -120.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10026,
+      "duration": 86,
+      "reward": -86.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10027,
+      "duration": 115,
+      "reward": -115.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10028,
+      "duration": 115,
+      "reward": -115.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10029,
+      "duration": 113,
+      "reward": -113.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10030,
+      "duration": 115,
+      "reward": -115.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10031,
+      "duration": 113,
+      "reward": -113.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10032,
+      "duration": 85,
+      "reward": -85.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10033,
+      "duration": 113,
+      "reward": -113.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10034,
+      "duration": 121,
+      "reward": -121.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10035,
+      "duration": 113,
+      "reward": -113.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10036,
+      "duration": 113,
+      "reward": -113.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10037,
+      "duration": 122,
+      "reward": -122.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10038,
+      "duration": 87,
+      "reward": -87.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10039,
+      "duration": 113,
+      "reward": -113.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10040,
+      "duration": 117,
+      "reward": -117.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10041,
+      "duration": 120,
+      "reward": -120.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10042,
+      "duration": 97,
+      "reward": -97.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10043,
+      "duration": 90,
+      "reward": -90.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10044,
+      "duration": 120,
+      "reward": -120.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10045,
+      "duration": 95,
+      "reward": -95.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10046,
+      "duration": 122,
+      "reward": -122.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10047,
+      "duration": 120,
+      "reward": -120.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10048,
+      "duration": 121,
+      "reward": -121.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10049,
+      "duration": 121,
+      "reward": -121.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10050,
+      "duration": 116,
+      "reward": -116.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10051,
+      "duration": 114,
+      "reward": -114.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10052,
+      "duration": 121,
+      "reward": -121.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10053,
+      "duration": 120,
+      "reward": -120.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10054,
+      "duration": 96,
+      "reward": -96.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10055,
+      "duration": 114,
+      "reward": -114.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10056,
+      "duration": 118,
+      "reward": -118.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10057,
+      "duration": 116,
+      "reward": -116.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10058,
+      "duration": 115,
+      "reward": -115.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10059,
+      "duration": 115,
+      "reward": -115.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10060,
+      "duration": 122,
+      "reward": -122.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10061,
+      "duration": 121,
+      "reward": -121.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10062,
+      "duration": 88,
+      "reward": -88.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10063,
+      "duration": 114,
+      "reward": -114.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10064,
+      "duration": 85,
+      "reward": -85.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10065,
+      "duration": 114,
+      "reward": -114.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10066,
+      "duration": 115,
+      "reward": -115.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10067,
+      "duration": 120,
+      "reward": -120.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10068,
+      "duration": 88,
+      "reward": -88.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10069,
+      "duration": 85,
+      "reward": -85.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10070,
+      "duration": 113,
+      "reward": -113.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10071,
+      "duration": 123,
+      "reward": -123.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10072,
+      "duration": 116,
+      "reward": -116.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10073,
+      "duration": 87,
+      "reward": -87.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10074,
+      "duration": 90,
+      "reward": -90.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10075,
+      "duration": 116,
+      "reward": -116.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10076,
+      "duration": 97,
+      "reward": -97.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10077,
+      "duration": 121,
+      "reward": -121.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10078,
+      "duration": 120,
+      "reward": -120.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10079,
+      "duration": 114,
+      "reward": -114.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10080,
+      "duration": 115,
+      "reward": -115.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10081,
+      "duration": 88,
+      "reward": -88.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10082,
+      "duration": 120,
+      "reward": -120.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10083,
+      "duration": 119,
+      "reward": -119.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10084,
+      "duration": 113,
+      "reward": -113.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10085,
+      "duration": 123,
+      "reward": -123.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10086,
+      "duration": 121,
+      "reward": -121.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10087,
+      "duration": 114,
+      "reward": -114.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10088,
+      "duration": 120,
+      "reward": -120.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10089,
+      "duration": 96,
+      "reward": -96.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10090,
+      "duration": 115,
+      "reward": -115.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10091,
+      "duration": 116,
+      "reward": -116.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10092,
+      "duration": 113,
+      "reward": -113.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10093,
+      "duration": 87,
+      "reward": -87.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10094,
+      "duration": 113,
+      "reward": -113.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10095,
+      "duration": 97,
+      "reward": -97.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10096,
+      "duration": 123,
+      "reward": -123.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10097,
+      "duration": 121,
+      "reward": -121.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10098,
+      "duration": 121,
+      "reward": -121.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    },
+    {
+      "seed": 10099,
+      "duration": 101,
+      "reward": -101.0,
+      "terminated": true,
+      "truncated": false,
+      "success": true
+    }
+  ]
+}

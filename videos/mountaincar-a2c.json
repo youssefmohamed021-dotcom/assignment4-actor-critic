@@ -1,0 +1,14 @@
+{
+  "frames": 115,
+  "fps": 30.0,
+  "size": [
+    600,
+    400
+  ],
+  "seed": 2026,
+  "duration": 114,
+  "reward": -114.0,
+  "terminated": true,
+  "truncated": false,
+  "chosen": 1
+}

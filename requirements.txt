@@ -1,0 +1,11 @@
+# Tested on Python 3.13.7, CPU
+gymnasium==1.4.0
+numpy==2.5.5
+torch==2.15.0
+pygame-ce==2.5.8
+moviepy==2.2.1
+imageio==2.38.2
+imageio-ffmpeg==0.8.2
+matplotlib==3.11.2
+wandb==0.31.2
+PyYAML==6.0.4

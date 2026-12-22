@@ -30,6 +30,8 @@ The live W&B project is private. The links below work without W&B access. Each c
 | Acrobot | [Chart](charts/acrobot.png) · [Data](results/acrobot/) | [MP4](videos/acrobot-ppo.mp4) | [MP4](videos/acrobot-sac.mp4) | [MP4](videos/acrobot-a2c.mp4) |
 | MountainCar | [Chart](charts/mountaincar.png) · [Data](results/mountaincar/) | [MP4](videos/mountaincar-ppo.mp4) | [MP4](videos/mountaincar-sac.mp4) | [MP4](videos/mountaincar-a2c.mp4) |
 
+In the [Acrobot SAC video](videos/acrobot-sac.mp4), the tip crosses the line on the last step. [View the final frame at step 89](videos/acrobot-sac-step-89.png). The recording includes the reset and all 89 actions at 15 frames per second.
+
 ![MountainCar validation, duration and hyperparameter charts](charts/mountaincar.png)
 
 ## Reproduce the results
@@ -43,7 +45,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe charts.py
 ~~~
 
-The tests cover advantage calculation, time-limit handling, replay wraparound, entropy-adjusted values and parameter updates. They also re-evaluate both finalists per model, replay all 900 selected-policy test episodes and decode all nine videos. Exact replay can depend on numerical libraries and CPU architecture.
+The tests cover advantage calculation, time-limit handling, replay wraparound, entropy-adjusted values and parameter updates. They also re-evaluate both finalists per model, replay all 900 selected-policy test episodes and compare every decoded video frame with a new Gymnasium replay. Exact replay can depend on numerical libraries and CPU architecture.
 
 Use a separate destination for fresh training. The first command below runs all tasks and algorithms. The second records nine new videos after training. To run one pair, append **--env acrobot --algo sac** to the first command and **--available** to the second. Valid environment keys are **cartpole**, **acrobot** and **mountaincar**. Algorithm keys are **ppo**, **sac** and **a2c**.
 

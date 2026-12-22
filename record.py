@@ -15,11 +15,48 @@ import torch
 from experiment import ROOT, ENV, ALGORITHMS, features, load_actor, save
 
 
-def check_movie(path, steps):
+class OrderedRecordVideo(gym.wrappers.RecordVideo):
+    """Use Gymnasium's capture logic but encode by frame index, not by timestamp."""
+
+    def stop_recording(self):
+        # Timestamp rounding can duplicate earlier frames even at the correct
+        # frame count. Send each RGB frame exactly once, including termination.
+        frames = self.recorded_frames
+        path = Path(self.video_folder) / f"{self._video_name}.mp4"
+        self.recorded_frames = []
+        self.recording = False
+        self._video_name = None
+        if not frames:
+            return
+        height, width = frames[0].shape[:2]
+        writer = imageio_ffmpeg.write_frames(
+            str(path), (width, height), fps=self.frames_per_sec, quality=9,
+            macro_block_size=1, output_params=["-movflags", "+faststart"])
+        try:
+            writer.send(None)
+            for frame in frames:
+                writer.send(np.ascontiguousarray(frame))
+        finally:
+            writer.close()
+        self.movie_info = check_movie(path, len(frames) - 1, frames)
+
+
+def check_movie(path, steps, reference=None):
     stream = imageio_ffmpeg.read_frames(str(path))
     try:
         meta = next(stream)
-        frames = sum(1 for _ in stream)
+        if reference is None:
+            frames = sum(1 for _ in stream)
+        else:
+            frames = 0
+            for raw, expected in zip(stream, reference, strict=True):
+                decoded = np.frombuffer(raw, dtype=np.uint8).reshape(expected.shape)
+                # Allow small codec errors. Compare spatial samples to avoid
+                # allocating multiple full-sized arrays for each frame.
+                delta = decoded[::3, ::3].astype(np.int16) - expected[::3, ::3]
+                if np.abs(delta).mean() > 0.5:
+                    raise ValueError(f"{path} diverges from the replay at step {frames}")
+                frames += 1
     finally:
         stream.close()
     if frames != steps + 1:
@@ -36,7 +73,7 @@ def record(folder, output, seed=2026):
     output.mkdir(parents=True, exist_ok=True)
     dst = output / (name + ".mp4")
     with tempfile.TemporaryDirectory(dir=output) as tmp:
-        env = gym.wrappers.RecordVideo(
+        env = OrderedRecordVideo(
             gym.make(ENV[task], render_mode="rgb_array"), str(Path(tmp) / "frames"),
             name_prefix=name, episode_trigger=lambda episode: episode == 0, disable_logger=True)
         try:
@@ -52,7 +89,9 @@ def record(folder, output, seed=2026):
         finally:
             env.close()
         mp4, = (Path(tmp) / "frames").glob("*.mp4")
-        info = check_movie(mp4, steps)
+        info = env.movie_info
+        if info["frames"] != steps + 1:
+            raise ValueError(f"Missing reset or step frame for {name}")
         mp4.replace(dst)
     info.update(seed=seed, duration=steps, reward=total, terminated=bool(terminated),
                 truncated=bool(truncated), chosen=result["chosen"])

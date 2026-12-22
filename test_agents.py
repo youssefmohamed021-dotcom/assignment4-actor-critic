@@ -3,11 +3,13 @@ import json
 import math
 import unittest
 
+import gymnasium as gym
+import numpy as np
 import torch
 
 from agents import DiscreteSAC, OnPolicy, Replay, gae, soft_value
 from experiment import (ALGORITHMS, BUDGET, ENV, GRID, ROOT, SCREEN, TEST_SEEDS, VALID_SEEDS,
-                        evaluate, load_actor, rank, summarize)
+                        evaluate, features, load_actor, rank, summarize)
 from record import check_movie
 
 torch.set_num_threads(1)
@@ -67,6 +69,24 @@ class Algorithms(unittest.TestCase):
                                                target.lerp(agent.q[0][4].weight, agent.tau))
 
 
+def replay_frames(task, actor, seed):
+    """Independently render the initial observation and all post-action states."""
+    env = gym.make(ENV[task], render_mode="rgb_array")
+    try:
+        state, _ = env.reset(seed=seed)
+        yield env.render()
+        while True:
+            with torch.no_grad():
+                obs = torch.from_numpy(features(task, state[None, :]))
+                action = actor(obs).argmax(-1).item()
+            state, _, terminated, truncated, _ = env.step(action)
+            yield env.render()
+            if terminated or truncated:
+                break
+    finally:
+        env.close()
+
+
 class Evidence(unittest.TestCase):
     def test_all_results(self):
         for task in ENV:
@@ -122,7 +142,11 @@ class Evidence(unittest.TestCase):
                     _, (episode,) = evaluate(task, actor, [meta["seed"]])
                     for field in ("duration", "reward", "terminated", "truncated"):
                         self.assertEqual(meta[field], episode[field])
-                    self.assertEqual(check_movie(path, meta["duration"])["frames"], meta["frames"])
+                    original = replay_frames(task, actor, meta["seed"])
+                    info = check_movie(path, meta["duration"], original)
+                    self.assertEqual(info["frames"], meta["frames"])
+                    self.assertEqual(info["fps"], meta["fps"])
+                    self.assertEqual(list(info["size"]), meta["size"])
 
 
 if __name__ == "__main__":
